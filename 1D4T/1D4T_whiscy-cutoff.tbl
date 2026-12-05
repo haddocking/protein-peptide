@@ -1,5 +1,7 @@
 assign (resi 52 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -19,12 +21,12 @@ assign (resi 52 and segid A)
        (resi 10 and segid B)
         or
        (resi 11 and segid B)
-        or
-       (resi 12 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 54 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -44,12 +46,12 @@ assign (resi 54 and segid A)
        (resi 10 and segid B)
         or
        (resi 11 and segid B)
-        or
-       (resi 12 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 55 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -69,12 +71,12 @@ assign (resi 55 and segid A)
        (resi 10 and segid B)
         or
        (resi 11 and segid B)
-        or
-       (resi 12 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 93 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -94,12 +96,12 @@ assign (resi 93 and segid A)
        (resi 10 and segid B)
         or
        (resi 11 and segid B)
-        or
-       (resi 12 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 94 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -119,7 +121,5 @@ assign (resi 94 and segid A)
        (resi 10 and segid B)
         or
        (resi 11 and segid B)
-        or
-       (resi 12 and segid B)
 ) 2.0 2.0 0.0
 

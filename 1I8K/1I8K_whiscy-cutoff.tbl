@@ -1,5 +1,7 @@
 assign (resi 5 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -17,12 +19,12 @@ assign (resi 5 and segid A)
        (resi 9 and segid B)
         or
        (resi 10 and segid B)
-        or
-       (resi 11 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 304 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -40,12 +42,12 @@ assign (resi 304 and segid A)
        (resi 9 and segid B)
         or
        (resi 10 and segid B)
-        or
-       (resi 11 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 360 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -63,12 +65,12 @@ assign (resi 360 and segid A)
        (resi 9 and segid B)
         or
        (resi 10 and segid B)
-        or
-       (resi 11 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 367 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -86,12 +88,12 @@ assign (resi 367 and segid A)
        (resi 9 and segid B)
         or
        (resi 10 and segid B)
-        or
-       (resi 11 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 368 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -109,12 +111,12 @@ assign (resi 368 and segid A)
        (resi 9 and segid B)
         or
        (resi 10 and segid B)
-        or
-       (resi 11 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 392 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -132,12 +134,12 @@ assign (resi 392 and segid A)
        (resi 9 and segid B)
         or
        (resi 10 and segid B)
-        or
-       (resi 11 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 413 and segid A)
 (
+       (resi 1 and segid B)
+        or
        (resi 2 and segid B)
         or
        (resi 3 and segid B)
@@ -155,7 +157,5 @@ assign (resi 413 and segid A)
        (resi 9 and segid B)
         or
        (resi 10 and segid B)
-        or
-       (resi 11 and segid B)
 ) 2.0 2.0 0.0
 
